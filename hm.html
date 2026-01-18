@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Sunnyside agency landing page</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      .top {
+        background-image: url(images/desktop/image-header.jpg);
+      }
+      .card5 {
+        background-image: url(images/desktop/image-graphic-design.jpg);
+      }
+      .card6 {
+        background-image: url(images/desktop/image-photography.jpg);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container bg-slate-100">
+      <div class="top bg-cover bg-center h-[700px] p-7 text-white">
+        <div class="top1 flex justify-between">
+          <img src="images/logo.svg" class="w-27 h-6" />
+          <div class="topp flex gap-5">
+            <p>About</p>
+            <p>Services</p>
+            <p>Projects</p>
+            <p
+              class="text-black bg-white rounded-full text-sm p-2 font-serif font-bold px-5"
+            >
+              CONTACT
+            </p>
+          </div>
+        </div>
+        <div
+          class="weare flex flex-col justify-center items-center h-50 min-h-screen pb-60 gap-20"
+        >
+          <strong class="text-4xl font-serif tracking-widest"
+            >WE ARE CREATIVES</strong
+          >
+          <img src="images/icon-arrow-down.svg" alt="" class="w-8 h-24" />
+        </div>
+      </div>
+      <div class="cards grid grid-cols-2">
+        <div
+          class="card1 bg-white flex flex-col items-start px-30 py-20 gap-6 justify-center"
+        >
+          <p class="font-bold text-4xl">Transform your<br />brand</p>
+          <p>
+            We are a full-service creative agency specializing in helping brands
+            grow fast. Engage your clients through compelling visuals that do
+            most of the marketing for you
+          </p>
+          <button class="text-xs font-serif font-semibold cursor-pointer hover:text-yellow-300">LEARN MORE</button>
+        </div>
+        <div class="card2">
+          <img src="images/desktop/image-transform.jpg" class="">
+        </div>
+        <div class="card3">
+          <img src="images/desktop/image-stand-out.jpg">
+        </div>
+        <div
+          class="card4 bg-white flex flex-col items-start px-30 py-20 gap-6 justify-center"
+        >
+          <p class="font-bold text-4xl">Stand out to the right<br />audience</p>
+          <p>
+            Using a collaborative formula of designers, researchers,
+            photograpners, videograpners, and copywriters, well bulld and extend
+            your brand in digital places.
+          </p>
+          <button class="text-xs font-serif font-semibold cursor-pointer hover:text-yellow-300">LEARN MORE</button>
+        </div>
+        <div class="card5 h-[450px] flex flex-col items-center justify-end text-center pb-5">
+          <p class="text-green-800 font-serif text-2xl font-bold">Graphic design</p>
+          <p class="text-green-800">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Hic ab quae<br>inventore dolor, explicabo corrupti! Assumenda culpa magnam, beatae id quibusdam<br>tenetur ut distinctio possimus. Nesciunt reiciendis aut sapiente pariatur.</p>
+        </div>
+        <div class="card6 h-[450px] flex flex-col items-center justify-end text-center pb-5">
+          <p class="text-blue-800 font-serif text-2xl font-bold">Photography</p>
+          <p class="text-blue-800">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Hic ab quae <br>inventore dolor, explicabo corrupti! Assumenda culpa magnam, beatae id quibusdam<br>tenetur ut distinctio possimus. Nesciunt reiciendis aut sapiente pariatur.</p>
+        </div>
+      </div>
+      <div class="client flex flex-col items-center py-28 gap-14">
+      <strong class="tracking-widest font-serif text-2xl text-gray-400">CLIENT TESTIMONIALS</strong>
+      <div class="carts flex">
+      <div class="prof flex flex-col items-center gap-6">
+        <img src="images/image-emily.jpg" class="rounded-full w-15 h-15">
+        <p class="text-center">Lorem ipsum dolor sit amet consectetur elit.<br>Facere ipsa corrupti rem a atque mollitia voluptatem <br>totam, optio pariatur? Dolorum, Reprehenderit</p>
+        <strong class="font-serif">Emily R.</strong>
+        <p class="text-gray-400">Marketing Director</p>
+      </div>
+      <div class="prof flex flex-col items-center gap-6">
+        <img src="images/image-thomas.jpg" class="rounded-full w-15 h-15">
+        <p class="text-center">Lorem ipsum dolor sit amet consectetur elit.<br>Facere ipsa corrupti rem a atque mollitia voluptatem <br>totam, optio pariatur? Dolorum, Reprehenderit</p>
+        <strong class="font-serif">Thomas S.</strong>
+        <p class="text-gray-400">Chief Operating Officer</p>
+      </div>
+      <div class="prof flex flex-col items-center gap-6">
+        <img src="images/image-jennie.jpg" class="rounded-full w-15 h-15">
+        <p class="text-center">Lorem ipsum dolor sit amet consectetur elit.<br>Facere ipsa corrupti rem a atque mollitia voluptatem <br>totam, optio pariatur? Dolorum, Reprehenderit</p>
+        <strong class="font-serif">Jennie F.</strong>
+        <p class="text-gray-400">Business Owner</p>
+      </div>
+      </div>
+      </div>
+      <div class="photos grid grid-cols-4 h-[100px]">
+        <img src="images/desktop/image-gallery-milkbottles.jpg" alt="">
+        <img src="images/desktop/image-gallery-orange.jpg" alt="">
+        <img src="images/desktop/image-gallery-cone.jpg" alt="">
+        <img src="images/desktop/image-gallery-sugarcubes.jpg" alt="">
+      </div>
+      <div class="phhoto flex flex-col gap-6 items-center bg-green-400/45 mt-92 py-20">
+        <img src="images/logo.svg" alt="" class="w-40">
+        <div class="soz flex gap-8">
+          <p>About</p>
+          <p>Services</p>
+          <p>Projects</p>
+        </div>
+        <div class="logos flex gap-6">
+          <img src="images/icon-facebook.svg" alt="" class="w-5 h-5">
+          <img src="images/icon-instagram.svg" alt="" class="w-5 h-5">
+          <img src="images/icon-twitter.svg" alt="" class="w-5 h-5">
+          <img src="images/icon-pinterest.svg" alt="" class="w-5 h-5">
+        </div>
+        </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .topchik {
+            background-image: url(images/desktop/image-header.jpg);
+        }
+        .card5 {
+            background-image: url(images/desktop/image-graphic-design.jpg);
+        }
+        .card6 {
+            background-image: url(images/desktop/image-photography.jpg);
+        }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="topchik bg-cover bg-center h-[700px]">
+        <div class="top flex justify-between p-6">
+          <img src="images/logo.svg" alt="" class="w-28 h-6" />
+          <div class="topp flex gap-8 text-white">
+            <p>About</p>
+            <p>Services</p>
+            <p>Projects</p>
+            <p class="font-bold p-2 px-6 bg-white rounded-full text-black font-serif">CONTACT</p>
+          </div>
+        </div>
+        <div class="creative flex flex-col items-center gap-20 mt-25">
+          <p class="font-bold text-5xl font-serif tracking-widest text-white">WE ARE CREATIVES</p>
+          <img src="images/icon-arrow-down.svg" alt="" class="h-24"/>
+        </div>
+      </div>
+      <div class="cards grid grid-cols-2">
+        <div class="card px-30 py-25 flex flex-col gap-8 bg-white justify-center">
+            <p class="text-4xl font-bold font-serif">Transform your<br>brand</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing<br>elit. Quosperspiciatis illum, amet eligendi vitae,<br> itaque neque harum dolore nam possimus earum repellendus</p>
+            <button class="cursor-pointer font-bold font-serif hover:text-yellow-300 -ml-100">LEARN MORE</button>
+        </div>
+        <div class="card2">
+            <img src="images/desktop/image-transform.jpg" alt="">
+        </div>
+        <div class="card3">
+            <img src="images/desktop/image-stand-out.jpg" alt="">
+        </div>
+        <div class="card px-30 py-25 flex flex-col gap-8 bg-white justify-center">
+            <p class="text-4xl font-bold font-serif">Stand out to the right<br>audience</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing<br>elit. Quosperspiciatis illum, amet eligendi vitae,<br> itaque neque harum dolore nam possimus earum repellendus</p>
+            <button class="cursor-pointer font-bold font-serif hover:text-red-400 -ml-100">LEARN MORE</button>
+        </div>
+        <div class="card5 h-[550px] text-green-800 text-center flex flex-col items-center justify-center">
+            <div class="text flex flex-col mt-80">
+            <p class="font-extrabold text-2xl font-serif">Graphic Design</p>
+            <p>Lorem ipsum dolor sit amet consectetur, adipi<br>sicing elit. Unde non quisquam veniam sequi<br> laborum vel nihil est. Dolorem, tenetur adipisci</p>
+            </div>
+        </div>
+        <div class="card6 h-[550px] text-blue-800 text-center flex flex-col items-center justify-center">
+            <div class="text flex flex-col mt-80">
+            <p class="font-extrabold text-2xl font-serif">Photography</p>
+            <p>Lorem ipsum dolor sit amet consectetur, adipi<br>sicing elit. Unde non quisquam veniam sequi<br> laborum vel nihil est. Dolorem, tenetur adipisci</p>
+            </div>
+        </div>
+      </div>
+      <div class="client py-30 flex flex-col gap-14">
+        
+        <p class="font-bold text-2xl font-serif tracking-widest text-gray-400 text-center">CLIENT TESTIMONIALS</p>
+        <div class="faces flex gap-20 items-center justify-center">
+        <div class="profile flex flex-col items-center gap-6">
+            <img src="images/image-emily.jpg" alt="" class="rounded-full w-15">
+            <p>Lorem ipsum dolor sit amet consectetur, adipi<br>sicing elit. Unde non quisquam veniam sequi<br> laborum vel nihil est. Dolorem, tenetur adipisci</p>
+            <strong class="font-serif">Emily R.</strong>
+            <p class="text-gray-400">Marketing Director</p>
+            </div>
+            <div class="profile flex flex-col items-center gap-6">
+            <img src="images/image-thomas.jpg" alt="" class="rounded-full w-15">
+            <p>Lorem ipsum dolor sit amet consectetur, adipi<br>sicing elit. Unde non quisquam veniam sequi<br> laborum vel nihil est. Dolorem, tenetur adipisci</p>
+            <strong class="font-serif">Thomas S.</strong>
+            <p class="text-gray-400">Chief Operating Officer</p>
+            </div>
+            <div class="profile flex flex-col items-center gap-6">
+            <img src="images/image-jennie.jpg" alt="" class="rounded-full w-15">
+            <p>Lorem ipsum dolor sit amet consectetur, adipi<br>sicing elit. Unde non quisquam veniam sequi<br> laborum vel nihil est. Dolorem, tenetur adipisci</p>
+            <strong class="font-serif">Jennie F.</strong>
+            <p class="text-gray-400">Business Owner</p>
+      </div>
+      </div>
+      </div>
+      <div class="photos grid grid-cols-4 h-[90px]">
+        <img src="images/desktop/image-gallery-milkbottles.jpg" alt="">
+        <img src="images/desktop/image-gallery-orange.jpg" alt="">
+        <img src="images/desktop/image-gallery-cone.jpg" alt="">
+        <img src="images/desktop/image-gallery-sugarcubes.jpg" alt="">
+      </div>
+      <div class="footer flex flex-col items-center pt-90 pb-24  mt-20 bg-green-500/45 gap-8">
+        <p class="font-extrabold text-green-900/60 text-3xl">sunnyside</p>
+        <div class="soz flex gap-10">
+            <p>About</p>
+            <p>Services</p>
+            <p>Projects</p>
+        </div>
+        <div class="logos flex gap-6 mt-8">
+            <img src="images/icon-facebook.svg" alt="">
+            <img src="images/icon-instagram.svg" alt="">
+            <img src="images/icon-twitter.svg" alt="">
+            <img src="images/icon-pinterest.svg" alt="">
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
